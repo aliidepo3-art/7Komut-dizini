@@ -1,0 +1,1 @@
+# 7Komut-dizini
